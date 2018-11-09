@@ -45,21 +45,3 @@ Pull requests are welcome! Please keep the following in mind:
 Unsure about whether you should open a pull request? Feel free to discuss it first in a ticket.
 
 Set up the project on your machine:
-
-```bash
-git clone https://github.com/webpro/release-it
-cd release-it
-npm install
-```
-
-Verify the tests are passing:
-
-```
-npm test
-```
-
-To make release-it globally available so you can run it on your (test) project:
-
-```
-npm link
-```

@@ -1,6 +1,6 @@
 # Git
 
-# Algemeen
+## Algemeen
 
 ## 📜 Bronnen
 

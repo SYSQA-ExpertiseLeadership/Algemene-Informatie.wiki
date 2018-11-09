@@ -1,6 +1,6 @@
 # {Titel}
 
-# Algemeen
+## Algemeen
 
 ## 📜 Bronnen
 
