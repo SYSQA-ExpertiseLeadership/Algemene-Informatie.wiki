@@ -12,16 +12,16 @@ Klik op de link voor meer informatie.
 ## ❤️ Manieren om te helpen
 
 * Verbeter een fout (Zie [hier]() hoe)
-* Schrijf over een onderwep dat jou intreseert
+* Schrijf over een onderwerp dat jou interesseert
 * Stel een vraag
 * Vertel andere over deze wiki
 * Geef feedback
 
 ## 🛎 Vraagen
 
-Heb je een vraag of opmering? Voel je vrij een _Issue_ te opennen.
+Heb je een vraag of opmerking? Voel je vrij een _Issue_ te oppennen.
 
-zorg wel dat je vraag of opmerking zo concreet mogelijk is (goede requerements).
+zorg wel dat je vraag of opmerking zo concreet mogelijk is (goede requirements).
 Zo kunnen we snel tot een geschikt antwoordt komen.
 
 ## 🐛 Bugjes
@@ -31,7 +31,7 @@ Fix hem zelf of maak een bugreport.
 
 ## 🎁 Pull Requests
 
-We staan altijd open voor _pull requests_.
+Wij staan altijd open voor _pull requests_.
 
 Niet zeker of je aanpassing geschikt is voor een _pull reqeust_?<br/>
 Voel je vrij om een _Issue_ te openen om het te bespreken
