@@ -1,53 +1,37 @@
-# Contribution Guidelines
+# Bijdragen
 
-First of all, thanks for thinking of contributing to this project! 👏
+Top dat je wil bijdragen aan een van onze projecten ! 👏
 
-This project has a [Contributor Covenant Code of Conduct](./CODE_OF_CONDUCT.md). By participating in this project you agree to abide by its terms.
+Op deze pagina zullen we een aantal zaken bespreken met
+betrekking tot de beste manier om dit aan te pakken.
 
-## ❤️ Ways to Contribute
+Ben je niet bekend met hoe [Git](./Technologieën/Git) en/of
+ [GitHub]((./Technologieën/GitHub)) werkt?<br/>
+Klik op de link voor meer informatie.
 
-* Blog or tweet about the project
-* Improve documentation
-* Fix a bug
-* Implement a new feature
-* Discuss potential ways to improve project
-* Improve existing implementation, performance, etc.
+## ❤️ Manieren om te helpen
 
-## 🛎 Questions
+* Verbeter een fout (Zie [hier]() hoe)
+* Schrijf over een onderwep dat jou intreseert
+* Stel een vraag
+* Vertel andere over deze wiki
+* Geef feedback
 
-Feel free to open a ticket with your question.
+## 🛎 Vraagen
 
-Please put some effort in requesting a new feature. If someone else is going to implement something, the least you can do is describe the feature in detail, and why it would be useful to others as well.
+Heb je een vraag of opmering? Voel je vrij een _Issue_ te opennen.
 
-## 🐛 File a Bug
+zorg wel dat je vraag of opmerking zo concreet mogelijk is (goede requerements).
+Zo kunnen we snel tot een geschikt antwoordt komen.
 
-In case you've encountered a bug, please make sure:
+## 🐛 Bugjes
 
-* You are using the [latest version](https://github.com/webpro/release-it/releases).
-* You have read the [documentation](https://github.com/webpro/release-it/blob/master/README.md)
-  first, and double-checked your configuration.
-* You have acknowledged from `--verbose` and `--debug` the errors are likely a
-  bug in this project
-  (and not coming from your environment or a dependency of this project).
-* In your issue description, please include:
-	* What you expected to see, and what happened instead.
-	* Your operating system and other environment information.
-	* As much information as possible, such as the command and configuration used.
-	* Interesting logs with `--verbose` and/or `--debug`.
-	* All steps to reproduce the issue.
+Een bug gevonden in code?
+Fix hem zelf of maak een bugreport.
 
 ## 🎁 Pull Requests
 
-Pull requests are welcome! Please keep the following in mind:
+We staan altijd open voor _pull requests_.
 
-* See below for instructions on how to set up the project on your machine.
-* To match the existing code styling, use `npm run prettier` before committing code.
-* Make sure the tests pass (run `npm test`).
-  Your changes probably deserve new tests as well. Remember that this project
-  is cross-platform compatible (macOS, Windows, Linux),
-* and that it runs in different versions of Node.
-
-Unsure about whether you should open a pull request?
-Feel free to discuss it first in a ticket.
-
-Set up the project on your machine:
+Niet zeker of je aanpassing geschikt is voor een _pull reqeust_?<br/>
+Voel je vrij om een _Issue_ te openen om het te bespreken
