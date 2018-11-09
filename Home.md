@@ -1,6 +1,6 @@
-Welcome to the wiki!
+# Welcome to the wiki
 
+## Onderwerpen
 
-# Expertise
-
+* [Technologieën](./Technologieën/Technologieën)
 * [TestAutomatisering](./TestAutomatisering/TestAutomatisering)
