@@ -1,0 +1,7 @@
+# {Titel}
+
+# Algemeen
+
+## 📜 Bronnen
+
+## 🛠️ Voorbeelden
