@@ -2,7 +2,7 @@ Beste Lezer:
 
 De volgende zaken zijn belangrijk om te onthouden bij het lezen van deze WIKI:
 
-**1. Dit is een work in progress**
+**1. Deze pagina is "work in progress"**
 
 We zijn nog aan het experimenteren met hoe we deze informatie het beste kunnen weergeven. Er kan nog veel veranderen.
 
