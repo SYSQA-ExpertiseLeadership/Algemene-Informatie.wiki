@@ -1,7 +1,8 @@
 # Technologieën
 
 ## onderwerpen
-* [Git](./Git.md)
-* [GitHub](./GitHub.md)
-* [MarkDown](./MarkDown.md)
-* [Docker](./Docker.md)
+
+* [Git](./Git)
+* [GitHub](./GitHub)
+* [MarkDown](./MarkDown)
+* [Docker](./Docker)

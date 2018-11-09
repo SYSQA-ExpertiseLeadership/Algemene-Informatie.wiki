@@ -2,5 +2,5 @@
 
 ## onderwerpen
 
-* [Selenium](./Selenium.md)
-* [Appium](./Appium.md)
+* [Selenium](./Selenium)
+* [Appium](./Appium)
