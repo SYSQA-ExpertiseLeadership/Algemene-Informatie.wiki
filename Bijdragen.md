@@ -24,8 +24,11 @@ Please put some effort in requesting a new feature. If someone else is going to 
 In case you've encountered a bug, please make sure:
 
 * You are using the [latest version](https://github.com/webpro/release-it/releases).
-* You have read the [documentation](https://github.com/webpro/release-it/blob/master/README.md) first, and double-checked your configuration.
-* You have acknowledged from `--verbose` and `--debug` the errors are likely a bug in this project (and not coming from your environment or a dependency of this project).
+* You have read the [documentation](https://github.com/webpro/release-it/blob/master/README.md)
+  first, and double-checked your configuration.
+* You have acknowledged from `--verbose` and `--debug` the errors are likely a
+  bug in this project
+  (and not coming from your environment or a dependency of this project).
 * In your issue description, please include:
 	* What you expected to see, and what happened instead.
 	* Your operating system and other environment information.
@@ -39,9 +42,12 @@ Pull requests are welcome! Please keep the following in mind:
 
 * See below for instructions on how to set up the project on your machine.
 * To match the existing code styling, use `npm run prettier` before committing code.
-* Make sure the tests pass (run `npm test`). Your changes probably deserve new tests as well.
-* Remember that this project is cross-platform compatible (macOS, Windows, Linux), and that it runs in different versions of Node.
+* Make sure the tests pass (run `npm test`).
+  Your changes probably deserve new tests as well. Remember that this project
+  is cross-platform compatible (macOS, Windows, Linux),
+* and that it runs in different versions of Node.
 
-Unsure about whether you should open a pull request? Feel free to discuss it first in a ticket.
+Unsure about whether you should open a pull request?
+Feel free to discuss it first in a ticket.
 
 Set up the project on your machine:
